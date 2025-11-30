@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Amor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <div class="overlay"></div>
+
+    <header>
+        <h1>Para mi amor bonito ❤️</h1>
+        <p class="subtitulo">Te mereces esto y más mi vida.</p>
+    </header>
+
+    <section class="mensaje">
+        <h2>Lo que siento por ti ✨</h2>
+        <p>
+            Desde que llegaste a mi vida por fin conozco el verdadero significado del amor.
+            llegaste a salvarme y estás logrando que mejore día a día por nuestro amor, no 
+            no soy muy buena con las palabras, pero quiero que sepas que el amor que siento
+            por ti no tiene límites y cada día crece mucho más, amo cada parte de ti y busco
+            que te sientas seguro y muy amado a mi lado, espero que lo que estamos construyendo
+            siga y se mantenga así de lindo. TE AMO MI NEGRITO 
+        </p>
+        <h3> <p class="subtitulo">Esta página es solo un pequeño detallito para recordarte cuánto te amo hoy y siempre.</p>
+        </h3>
+    </section>
+
+    <section class="galeria">
+        <h2>Nuestros Momentos 💞</h2>
+        <div class="fotos">
+<img src="ab.jpg" class="heart-img">
+<img src="bc.jpg" class="heart-img">
+<img src="cd.jpg" class="heart-img">
+<img src="de.jpg" class="heart-img">
+<img src="ef.jpg" class="heart-img">
+<img src="fg.jpg" class="heart-img">
+<img src="gh.jpg" class="heart-img">
+<img src="hi.jpg" class="heart-img">
+<img src="ij.jpg" class="heart-img">
+<img src="jk.jpg" class="heart-img">
+
+
+        </div>
+    </section>
+
+    <footer>
+        <p>Con todo mi amor para ti ❤️</p>
+    </footer>
+<script>
+    function crearCorazones() {
+        let intervalo = setInterval(() => {
+            for (let i = 0; i < 5; i++) {  // cantidad de corazones por ráfaga
+                let heart = document.createElement("div");
+                heart.classList.add("heart");
+                heart.textContent = "❤";
+
+                // posición aleatoria
+                heart.style.left = Math.random() * 100 + "vw";
+                heart.style.top = Math.random() * 100 + "vh";
+
+                // tamaños al azar (más suave)
+                heart.style.fontSize = (20 + Math.random() * 30) + "px";
+
+                // duración lenta
+                heart.style.animationDuration = "8s";
+
+                document.body.appendChild(heart);
+
+                // eliminarlos después de flotar lentamente
+                setTimeout(() => heart.remove(), 8000);
+            }
+        }, 800);
+
+        // detener creación a los 10 segundos
+        setTimeout(() => {
+            clearInterval(intervalo);
+        }, 10000);
+    }
+
+    // iniciar corazones
+    crearCorazones();
+</script>
+<div class="heart-container">
+    <img src="foto.jpg" class="heart-img">
+</div>
+
+<button id="loveButton">Haz clic aquí mi amor❤️</button>
+<div id="heartContainer"></div>
+<script>
+document.getElementById("loveButton").addEventListener("click", () => {
+
+  // ❤️ Lanzar corazones
+  for (let i = 0; i < 15; i++) {
+    let heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.textContent = "❤️";
+
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.top = (window.innerHeight - 50) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 2000);
+  }
+
+  // ❤️ Crear el texto "TE AMO"
+  let teAmo = document.createElement("div");
+  teAmo.classList.add("teAmo");
+  teAmo.textContent = "TE AMO ❤️";
+
+  // Posición al centro
+  teAmo.style.left = (window.innerWidth / 2 - 60) + "px";
+  teAmo.style.top = (window.innerHeight / 2) + "px";
+
+  document.body.appendChild(teAmo);
+
+  setTimeout(() => teAmo.remove(), 2000);
+});
+</script>
+
+</body>
+</html>
